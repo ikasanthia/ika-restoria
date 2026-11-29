@@ -48,3 +48,6 @@ Route::middleware('role:admin')->group(function () {
     Route::resource('reservations', ReservationController::class)->except(['store']);
     Route::resource('tables', TableController::class);
 });
+
+Route::get('/auth/redirect-google', [AuthController::class, 'redirectToGoogle'])->name('redirect.google');
+Route::get('/google/callback', [AuthController::class, 'handleGoogleCallback'])->name('google.callback');
