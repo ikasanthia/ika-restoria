@@ -17,7 +17,7 @@
     <div class="card-body">
         <form action="{{ route('user.store') }}" method="POST">
             @csrf
-            
+
             <div class="row">
                 <!-- Name -->
                 <div class="col-md-6 mb-3">
@@ -52,6 +52,21 @@
                 <div class="col-md-6 mb-3">
                     <label for="password_confirmation" class="form-label">Confirm Password <span class="text-danger">*</span></label>
                     <input type="password" name="password_confirmation" id="password_confirmation" class="form-control" required>
+                </div>
+            </div>
+
+            <div class="row">
+                <!-- Role -->
+                <div class="col-md-6 mb-3">
+                    <label for="role" class="form-label">Role <span class="text-danger">*</span></label>
+                    <select name="role" id="role" class="form-select @error('role') is-invalid @enderror" required>
+                        <option value="">-- Pilih Role --</option>
+                        <option value="pelanggan" {{ old('role') === 'pelanggan' ? 'selected' : '' }}>Pelanggan</option>
+                        <option value="admin" {{ old('role') === 'admin' ? 'selected' : '' }}>Admin</option>
+                    </select>
+                    @error('role')
+                        <div class="invalid-feedback">{{ $message }}</div>
+                    @enderror
                 </div>
             </div>
 

@@ -27,9 +27,10 @@
             <table class="table table-centered table-nowrap mb-0 rounded">
                 <thead class="thead-light">
                     <tr>
-                        <th class="border-0 rounded-start">#</th>
+                        <th class="border-0 rounded-start">No</th>
                         <th class="border-0">NAMA</th>
                         <th class="border-0">EMAIL</th>
+                        <th class="border-0">ROLE</th>
                         <th class="border-0 rounded-end">AKSI</th>
                     </tr>
                 </thead>
@@ -39,6 +40,13 @@
                             <td>{{ $index + 1 }}</td>
                             <td class="fw-bold">{{ $user->name }}</td>
                             <td>{{ $user->email }}</td>
+                            <td>
+                                @if($user->role === 'admin')
+                                    <span class="badge bg-primary">Admin</span>
+                                @else
+                                    <span class="badge bg-secondary">Pelanggan</span>
+                                @endif
+                            </td>
                             <td>
                                 <a href="{{ route('user.edit', $user->id) }}" class="btn btn-sm btn-warning">Edit</a>
                                 <form action="{{ route('user.destroy', $user->id) }}" method="POST" class="d-inline" onsubmit="return confirm('Apakah Anda yakin ingin menghapus user ini?')">
@@ -50,7 +58,7 @@
                         </tr>
                     @empty
                         <tr>
-                            <td colspan="4" class="text-center py-3">Belum ada data user.</td>
+                            <td colspan="5" class="text-center py-3">Belum ada data user.</td>
                         </tr>
                     @endforelse
                 </tbody>

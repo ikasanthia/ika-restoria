@@ -18,7 +18,7 @@
         <form action="{{ route('user.update', $user->id) }}" method="POST">
             @csrf
             @method('PUT')
-            
+
             <div class="row">
                 <!-- Name -->
                 <div class="col-md-6 mb-3">
@@ -53,6 +53,20 @@
                 <div class="col-md-6 mb-3">
                     <label for="password_confirmation" class="form-label">Confirm Password</label>
                     <input type="password" name="password_confirmation" id="password_confirmation" class="form-control">
+                </div>
+            </div>
+
+            <div class="row">
+                <!-- Role -->
+                <div class="col-md-6 mb-3">
+                    <label for="role" class="form-label">Role <span class="text-danger">*</span></label>
+                    <select name="role" id="role" class="form-select @error('role') is-invalid @enderror" required>
+                        <option value="pelanggan" {{ old('role', $user->role) === 'pelanggan' ? 'selected' : '' }}>Pelanggan</option>
+                        <option value="admin" {{ old('role', $user->role) === 'admin' ? 'selected' : '' }}>Admin</option>
+                    </select>
+                    @error('role')
+                        <div class="invalid-feedback">{{ $message }}</div>
+                    @enderror
                 </div>
             </div>
 
