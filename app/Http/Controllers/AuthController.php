@@ -7,6 +7,7 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Str;
 use Laravel\Socialite\Facades\Socialite;
+use App\Notifications\WelcomeUserNotification;
 
 class AuthController extends Controller
 {
@@ -55,12 +56,14 @@ class AuthController extends Controller
             'password' => ['required', 'min:4', 'confirmed'],
         ]);
 
-        User::create([
+        $user = User::create([
             'name'     => $validated['name'],
             'email'    => $validated['email'],
             'password' => Hash::make($validated['password']),
             'role'     => 'pelanggan',
         ]);
+
+        $user->notify(new WelcomeUserNotification());
 
         return redirect()->route('login')
             ->with('status', 'Registrasi akun berhasil! Silakan masuk.');

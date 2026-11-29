@@ -7,6 +7,7 @@ use Illuminate\Support\Facades\DB;
 use App\Models\Reservation;
 use App\Models\Table;
 use Illuminate\Support\Facades\Auth;
+use App\Notifications\ReservationConfirmedNotification;
 
 class ReservationController extends Controller
 {
@@ -34,7 +35,7 @@ class ReservationController extends Controller
             'special_requests' => 'nullable|string'
         ]);
 
-        Reservation::create([
+        $reservation = Reservation::create([
             'table_id' => $request->table_id,
             'name' => $request->name,
             'email' => $request->email,
@@ -42,6 +43,8 @@ class ReservationController extends Controller
             'guests_count' => $request->guests_count,
             'special_requests' => $request->special_requests,
         ]);
+
+        Auth::user()->notify(new ReservationConfirmedNotification($reservation));
 
         return redirect()->back()->with('reservation_success', 'Reservasi meja berhasil dikonfirmasi!');
     }
