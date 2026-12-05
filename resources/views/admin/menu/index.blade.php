@@ -50,11 +50,20 @@
             </thead>
             <tbody>
                 @forelse($menu as $item)
+                    @php
+                        $totalFoto = ($item->foto ? 1 : 0) + $item->images->count();
+                        $fotoUtama = $item->foto ?? ($item->images->first()->gambar ?? null);
+                    @endphp
                     <tr>
                         <td><span class="fw-bold">{{ $loop->iteration }}</span></td>
                         <td>
-                            @if($item->foto)
-                                <img src="{{ asset('storage/' . $item->foto) }}" alt="{{ $item->nama_menu }}" width="60" class="rounded">
+                            @if($fotoUtama)
+                                <div class="d-flex align-items-center gap-1">
+                                    <img src="{{ asset('storage/' . $fotoUtama) }}" alt="{{ $item->nama_menu }}" width="60" height="60" class="rounded" style="object-fit: cover;">
+                                    @if($totalFoto > 1)
+                                        <span class="badge bg-info text-dark">+{{ $totalFoto - 1 }}</span>
+                                    @endif
+                                </div>
                             @else
                                 <span class="badge bg-secondary">Tidak ada foto</span>
                             @endif

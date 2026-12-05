@@ -9,7 +9,7 @@
                 <div class="col-lg-6 text-center text-lg-start">
                     <h1 class="display-3 text-white animated slideInLeft">Nikmati Hidangan<br>Lezat Kami</h1>
                     <p class="text-white animated slideInLeft mb-4 pb-2">Selamat datang di Restoria - Cafe & Resto! Kami menyajikan berbagai pilihan kuliner istimewa dengan bahan segar berkualitas tinggi dan cita rasa terbaik untuk menemani momen berharga Anda.</p>
-                    <a href="#menu" class="btn btn-primary py-sm-3 px-sm-5 me-3 animated slideInLeft">Our Menu</a>
+                    <a href="menu" class="btn btn-primary py-sm-3 px-sm-5 me-3 animated slideInLeft">Our Menu</a>
                 </div>
                 <div class="col-lg-6 text-center text-lg-end overflow-hidden">
                     <img class="img-fluid" src="{{ asset('assets-guest/img/hero.png') }}" alt="Hero Restoria">
@@ -123,347 +123,124 @@
                 <h5 class="section-title ff-secondary text-center text-primary fw-normal">Daftar Menu</h5>
                 <h1 class="mb-5">Menu Terfavorit Kami</h1>
             </div>
-            <div class="tab-class text-center wow fadeInUp" data-wow-delay="0.1s">
-                <ul class="nav nav-pills d-inline-flex justify-content-center border-bottom mb-5">
-                    <li class="nav-item">
-                        <a class="d-flex align-items-center text-start mx-3 ms-0 pb-3 active" data-bs-toggle="pill" href="#tab-1">
-                            <i class="fa fa-coffee fa-2x text-primary"></i>
-                            <div class="ps-3">
-                                <small class="text-body">Spesial</small>
-                                <h6 class="mt-n1 mb-0">Sarapan</h6>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="d-flex align-items-center text-start mx-3 pb-3" data-bs-toggle="pill" href="#tab-2">
-                            <i class="fa fa-hamburger fa-2x text-primary"></i>
-                            <div class="ps-3">
-                                <small class="text-body">Favorit</small>
-                                <h6 class="mt-n1 mb-0">Makan Siang</h6>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="d-flex align-items-center text-start mx-3 me-0 pb-3" data-bs-toggle="pill" href="#tab-3">
-                            <i class="fa fa-utensils fa-2x text-primary"></i>
-                            <div class="ps-3">
-                                <small class="text-body">Lezat</small>
-                                <h6 class="mt-n1 mb-0">Makan Malam</h6>
-                            </div>
-                        </a>
-                    </li>
-                </ul>
-                <div class="tab-content">
-                    <!-- TAB 1: SARAPAN -->
-                    <div id="tab-1" class="tab-pane fade show p-0 active">
-                        <div class="row g-4">
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-1.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Roti Bakar Kaya Toast</span>
-                                            <span class="text-primary">Rp 22.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Roti panggang renyah isi selai kaya dan mentega gurih.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-2.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Nasi Uduk Spesial</span>
-                                            <span class="text-primary">Rp 28.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Nasi gurih harum dengan telur, ayam suwir, dan sambal.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-3.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Pancake Sirup Mapel</span>
-                                            <span class="text-primary">Rp 25.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Pancake lembut disajikan dengan butter dan sirup mapel manis.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-4.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Croissant Keju & Daging</span>
-                                            <span class="text-primary">Rp 30.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Pastry renyah dengan isian keju lumer dan smoked beef.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-5.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Omelet Sayur & Keju</span>
-                                            <span class="text-primary">Rp 24.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Telur dadar lembut isi paprika, jamur, dan keju melted.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-6.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Bubur Ayam Restoria</span>
-                                            <span class="text-primary">Rp 20.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Bubur lembut hangat dengan toping ayam gurih dan cakwe.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-7.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Kopi Susu Restoria</span>
-                                            <span class="text-primary">Rp 18.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Perpaduan espresso mantap dengan susu segar dan gula aren.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-8.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Teh Lemon Hangat</span>
-                                            <span class="text-primary">Rp 15.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Seduhan teh segar dengan perasan jeruk lemon asli.</small>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
 
-                    <!-- TAB 2: MAKAN SIANG -->
-                    <div id="tab-2" class="tab-pane fade show p-0">
-                        <div class="row g-4">
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-1.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Nasi Goreng Special</span>
-                                            <span class="text-primary">Rp 35.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Nasi goreng wangi khas Restoria disajikan dengan telor & sate.</small>
+            @if($kategoris->isEmpty())
+                <div class="text-center text-muted py-4">
+                    Belum ada kategori atau menu yang tersedia.
+                </div>
+            @else
+                <div class="tab-class text-center wow fadeInUp" data-wow-delay="0.1s">
+                    <ul class="nav nav-pills d-inline-flex justify-content-center border-bottom mb-5 flex-wrap">
+                        @foreach($kategoris as $kat)
+                            @php $katKey = $kat->getKey(); @endphp
+                            <li class="nav-item">
+                                <a class="d-flex align-items-center text-start mx-3 {{ $loop->first ? 'ms-0 active' : '' }} pb-3" data-bs-toggle="pill" href="#tab-kategori-{{ $katKey }}">
+                                    <i class="fa fa-utensils fa-2x text-primary"></i>
+                                    <div class="ps-3">
+                                        <small class="text-body">Kategori</small>
+                                        <h6 class="mt-n1 mb-0">{{ $kat->nama_kategori }}</h6>
                                     </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-2.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Ayam Geprek Sambal Korek</span>
-                                            <span class="text-primary">Rp 28.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Ayam crispy renyah digeprek dengan sambal korek pedas gurih.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-3.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Chicken Burger & Fries</span>
-                                            <span class="text-primary">Rp 38.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Burger ayam juicy bersaus spesial disajikan dengan kentang renyah.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-4.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Mie Goreng Seafood</span>
-                                            <span class="text-primary">Rp 32.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Mie bumbu rempah melimpah dengan udang dan cumi segar.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-5.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Soto Ayam Madura</span>
-                                            <span class="text-primary">Rp 27.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Soto kuah kuning kental kaya rempah lengkap dengan koya.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-6.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Club Sandwich</span>
-                                            <span class="text-primary">Rp 30.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Sandwich lapis isi ayam, telur, keju, dan selada segar.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-7.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Es Matcha Latte</span>
-                                            <span class="text-primary">Rp 24.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Minuman matcha premium dengan kombinasi susu creamy.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-8.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Es Alpukat Kocok</span>
-                                            <span class="text-primary">Rp 22.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Alpukat segar dikocok lembut disiram cokelat dan susu kental manis.</small>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                                </a>
+                            </li>
+                        @endforeach
+                    </ul>
 
-                    <!-- TAB 3: MAKAN MALAM -->
-                    <div id="tab-3" class="tab-pane fade show p-0">
-                        <div class="row g-4">
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-1.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Sirloin Steak Sapi</span>
-                                            <span class="text-primary">Rp 85.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Daging sapi panggang empuk dengan saus lada hitam khas.</small>
+                    <div class="tab-content">
+                        @foreach($kategoris as $kat)
+                            @php
+                                $katKey = $kat->getKey();
+                                $itemsInCategory = $menus->where('kategori_id', $katKey);
+                            @endphp
+
+                            <div id="tab-kategori-{{ $katKey }}" class="tab-pane fade {{ $loop->first ? 'show active' : '' }} p-0">
+                                @if($itemsInCategory->isEmpty())
+                                    <div class="text-center text-muted py-4">
+                                        Belum ada menu pada kategori {{ $kat->nama_kategori }}.
                                     </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-2.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Spaghetti Carbonara</span>
-                                            <span class="text-primary">Rp 45.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Pasta creamy lembut dengan potongan smoked beef dan keju parut.</small>
+                                @else
+                                    <div class="row g-4">
+                                        @foreach($itemsInCategory as $item)
+                                            @php
+                                                $galleryImages = $item->images ?? collect();
+                                                $allPhotoPaths = collect();
+
+                                                foreach ($galleryImages as $img) {
+                                                    if (!empty($img->gambar)) {
+                                                        $allPhotoPaths->push($img->gambar);
+                                                    }
+                                                }
+
+                                                if (!empty($item->foto) && !$allPhotoPaths->contains($item->foto)) {
+                                                    $allPhotoPaths->prepend($item->foto);
+                                                }
+
+                                                $primaryPhoto = $allPhotoPaths->first()
+                                                    ? asset('storage/' . $allPhotoPaths->first())
+                                                    : asset('assets-guest/img/menu-1.jpg');
+
+                                                $photoUrlsJson = $allPhotoPaths->map(fn($p) => asset('storage/' . $p))->values()->toJson();
+                                            @endphp
+
+                                            <div class="col-lg-6">
+                                                <div class="d-flex align-items-center">
+                                                    <img class="flex-shrink-0 img-fluid rounded"
+                                                         src="{{ $primaryPhoto }}"
+                                                         alt="{{ $item->nama_menu }}"
+                                                         style="width: 80px; height: 80px; object-fit: cover; {{ $allPhotoPaths->count() > 1 ? 'cursor: pointer;' : '' }}"
+                                                         @if($allPhotoPaths->count() > 1)
+                                                             onclick='openRestoriaGallery(@json($item->nama_menu), {!! $photoUrlsJson !!})'
+                                                             title="Klik untuk melihat {{ $allPhotoPaths->count() }} foto"
+                                                         @endif>
+
+                                                    <div class="w-100 d-flex flex-column text-start ps-4">
+                                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                            <span>
+                                                                {{ $item->nama_menu }}
+                                                                @if($allPhotoPaths->count() > 1)
+                                                                    <button type="button"
+                                                                            class="badge bg-primary border-0 ms-1"
+                                                                            style="font-size: 0.7rem; cursor: pointer;"
+                                                                            onclick='openRestoriaGallery(@json($item->nama_menu), {!! $photoUrlsJson !!})'>
+                                                                        {{ $allPhotoPaths->count() }} Foto
+                                                                    </button>
+                                                                @endif
+                                                            </span>
+                                                            <span class="text-primary">Rp {{ number_format($item->harga, 0, ',', '.') }}</span>
+                                                        </h5>
+                                                        <small class="fst-italic">{{ $item->deskripsi ?: 'Hidangan spesial pilihan Restoria.' }}</small>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        @endforeach
                                     </div>
-                                </div>
+                                @endif
                             </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-3.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Ayam Bakar Madu</span>
-                                            <span class="text-primary">Rp 38.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Ayam bakar bumbu manis gurih disajikan dengan sambal terasi.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-4.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Sup Buntut Sapi</span>
-                                            <span class="text-primary">Rp 65.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Sup empuk dengan kuah kaldu sapi kaya bumbu dan rempah alami.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-5.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Pizza Margherita</span>
-                                            <span class="text-primary">Rp 50.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Pizza bertekstur empuk dengan saus tomat segar dan keju mozarella.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-6.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Ikan Gurame Terbang</span>
-                                            <span class="text-primary">Rp 55.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Ikan gurame goreng super renyah disajikan lengkap dengan kecap pedas.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-7.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Ice Americano</span>
-                                            <span class="text-primary">Rp 20.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Espresso murni dingin dengan karakter rasa kopi yang mantap.</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 img-fluid rounded" src="{{ asset('assets-guest/img/menu-8.jpg') }}" alt="" style="width: 80px;">
-                                    <div class="w-100 d-flex flex-column text-start ps-4">
-                                        <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                            <span>Mocktail Berry Fresh</span>
-                                            <span class="text-primary">Rp 26.000</span>
-                                        </h5>
-                                        <small class="fst-italic">Minuman soda bersoda segar perpaduan campuran buah beri pilihan.</small>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+                        @endforeach
                     </div>
                 </div>
-            </div>
+            @endif
         </div>
     </div>
     <!-- Menu End -->
+
+    <!-- Popup Galeri Foto Menu (Murni JS Polos, Anti Macet) -->
+    <div id="restoriaGalleryOverlay"
+         onclick="if(event.target === this) closeRestoriaGallery();"
+         style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.75); z-index: 99999; align-items: center; justify-content: center; padding: 16px;">
+        <div style="background: #fff; color: #0F172B; width: 100%; max-width: 560px; border-radius: 8px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.35);">
+            <div style="display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; border-bottom: 1px solid #e5e7eb;">
+                <h5 id="restoriaGalleryTitle" style="margin: 0; font-size: 1.1rem; font-weight: 600;">Galeri Foto Menu</h5>
+                <button type="button"
+                        onclick="closeRestoriaGallery()"
+                        style="background: transparent; border: none; font-size: 1.5rem; line-height: 1; cursor: pointer; color: #333;">
+                    &times;
+                </button>
+            </div>
+            <div id="restoriaGalleryBody"
+                 style="padding: 18px; display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; max-height: 75vh; overflow-y: auto;">
+            </div>
+        </div>
+    </div>
 
     <!-- Reservation Start -->
     <div class="container-xxl py-5 px-0 wow fadeInUp" data-wow-delay="0.1s" id="booking">
@@ -480,17 +257,16 @@
                     <h5 class="section-title ff-secondary text-start text-primary fw-normal">Reservasi</h5>
                     <h1 class="text-white mb-4">Pesan Meja Secara Online</h1>
                     @if(session('reservation_success'))
-    <div class="alert alert-success alert-dismissible fade show mb-4" role="alert">
-        {{ session('reservation_success') }}
-        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-    </div>
-    <script>
-        alert("{{ session('reservation_success') }}");
-    </script>
-@endif
+                        <div class="alert alert-success alert-dismissible fade show mb-4" role="alert">
+                            {{ session('reservation_success') }}
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                        </div>
+                        <script>
+                            alert("{{ session('reservation_success') }}");
+                        </script>
+                    @endif
 
-
-                  <form action="{{ route('reservations.store') }}" method="POST">
+                    <form action="{{ route('reservations.store') }}" method="POST">
                         @csrf
 
                         <div class="row g-3">
@@ -696,4 +472,55 @@
         </div>
     </div>
     <!-- Testimonial End -->
+
+    <script>
+        function openRestoriaGallery(menuName, photoUrls) {
+            const overlay = document.getElementById('restoriaGalleryOverlay');
+            const title = document.getElementById('restoriaGalleryTitle');
+            const body = document.getElementById('restoriaGalleryBody');
+
+            if (!overlay || !title || !body) return;
+
+            title.textContent = 'Galeri Foto - ' + menuName;
+            body.innerHTML = '';
+
+            if (!Array.isArray(photoUrls) || photoUrls.length === 0) {
+                body.innerHTML = '<p style="margin:0;">Tidak ada foto tambahan.</p>';
+            } else {
+                photoUrls.forEach((url, idx) => {
+                    const card = document.createElement('div');
+                    card.style.textAlign = 'center';
+
+                    const img = document.createElement('img');
+                    img.src = url;
+                    img.alt = menuName + ' ' + (idx + 1);
+                    img.style.width = '220px';
+                    img.style.height = '180px';
+                    img.style.objectFit = 'cover';
+                    img.style.borderRadius = '6px';
+                    img.style.border = '1px solid #ddd';
+                    img.style.display = 'block';
+
+                    const label = document.createElement('div');
+                    label.textContent = 'Foto ' + (idx + 1);
+                    label.style.fontSize = '0.8rem';
+                    label.style.color = '#666';
+                    label.style.marginTop = '4px';
+
+                    card.appendChild(img);
+                    card.appendChild(label);
+                    body.appendChild(card);
+                });
+            }
+
+            overlay.style.display = 'flex';
+        }
+
+        function closeRestoriaGallery() {
+            const overlay = document.getElementById('restoriaGalleryOverlay');
+            if (overlay) {
+                overlay.style.display = 'none';
+            }
+        }
+    </script>
 @endsection

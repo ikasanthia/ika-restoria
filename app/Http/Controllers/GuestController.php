@@ -2,19 +2,22 @@
 
 namespace App\Http\Controllers;
 
-//use Illuminate\Http\Request;
-use Illuminate\Support\Facades\DB; // <-- TAMBAHAN 1: Diimpor di atas agar Query Builder bisa dipakai
+use App\Models\Kategori;
+use App\Models\Menu;
+use Illuminate\Support\Facades\DB;
 
 class GuestController extends Controller
 {
     // Menampilkan halaman Home (guest/home.blade.php)
     public function home()
     {
-        // TAMBAHAN 2: Mengambil data meja menggunakan Query Builder
         $tables = DB::table('tables')->get();
 
-        // Mengirimkan variabel $tables ke view guest/home.blade.php
-        return view('guest.home', compact('tables'));
+        // Mengambil kategori dan menu beserta gambar-gambarnya
+        $kategoris = Kategori::all();
+        $menus = Menu::with(['kategori', 'images'])->get();
+
+        return view('guest.home', compact('tables', 'kategoris', 'menus'));
     }
 
     // Menampilkan halaman Contact Us (guest/contact.blade.php)

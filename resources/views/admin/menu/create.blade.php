@@ -66,8 +66,9 @@
             </div>
 
             <div class="mb-3">
-                <label for="foto" class="form-label">Foto Menu (Opsional)</label>
-                <input type="file" class="form-control" id="foto" name="foto">
+                <label for="gambar" class="form-label">Foto Menu (Bisa pilih lebih dari satu)</label>
+                <input type="file" class="form-control" id="gambar" name="gambar[]" accept=".jpg,.jpeg,.png,.webp" multiple>
+                <small class="text-muted">Boleh pilih 1 atau beberapa gambar sekaligus (JPG, JPEG, PNG, WEBP).</small>
             </div>
 
             <button type="submit" class="btn btn-gray-800 mt-2">Simpan Menu</button>

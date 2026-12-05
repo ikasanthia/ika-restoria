@@ -23,4 +23,9 @@ class Menu extends Model
     {
         return $this->belongsTo(Kategori::class, 'kategori_id', 'kategori_id');
     }
+
+    public function images()
+    {
+        return $this->hasMany(MenuImage::class, 'menu_id');
+    }
 }

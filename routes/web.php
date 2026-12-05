@@ -43,6 +43,8 @@ Route::post('/forgot-password', [AuthController::class, 'resetPassword'])->name(
 Route::middleware('role:admin')->group(function () {
     Route::get('/admin', [AdminController::class, 'index'])->name('dashboard');
     Route::resource('kategori', KategoriController::class);
+    Route::delete('/menu/image/{imageId}', [MenuController::class, 'destroyImage'])->name('menu.image.destroy');
+    Route::delete('/menu/{menuId}/photo', [MenuController::class, 'destroyMainPhoto'])->name('menu.photo.destroy');
     Route::resource('menu', MenuController::class);
     Route::resource('banners', BannerController::class);
     Route::resource('user', UserController::class);

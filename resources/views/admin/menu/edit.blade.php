@@ -24,6 +24,13 @@
         </div>
     </div>
 
+    @if(session('success'))
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            {{ session('success') }}
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    @endif
+
     @if ($errors->any())
         <div class="alert alert-danger">
             <ul class="mb-0">
@@ -67,18 +74,56 @@
             </div>
 
             <div class="mb-3">
-                <label for="foto" class="form-label">Foto Menu (Opsional)</label>
-                @if($menu->foto)
-                    <div class="mb-2">
-                        <p class="small text-muted mb-1">Foto saat ini:</p>
-                        <img src="{{ asset('storage/' . $menu->foto) }}" alt="{{ $menu->nama_menu }}" width="100" class="img-thumbnail rounded">
-                    </div>
-                @endif
-                <input type="file" class="form-control" id="foto" name="foto">
-                <small class="text-muted">Biarkan kosong jika tidak ingin mengganti foto.</small>
+                <label class="form-label">Foto Menu Saat Ini</label>
+                <div class="d-flex flex-wrap gap-3 mb-2">
+                    @foreach($menu->images as $img)
+                        <div class="text-center border rounded p-2">
+                            <img src="{{ asset('storage/' . $img->gambar) }}" alt="{{ $menu->nama_menu }}" width="100" height="100" class="img-thumbnail rounded d-block mb-1" style="object-fit: cover;">
+                            <div class="small text-muted mb-1">
+                                {{ $menu->foto === $img->gambar ? 'Utama' : 'Galeri' }}
+                            </div>
+                            <button type="button" class="btn btn-sm btn-danger py-0 px-2" onclick="deleteMenuImage('{{ route('menu.image.destroy', $img->id) }}')">
+                                Hapus
+                            </button>
+                        </div>
+                    @endforeach
+
+                    @if($menu->foto && !$menu->images->contains('gambar', $menu->foto))
+                        <div class="text-center border rounded p-2">
+                            <img src="{{ asset('storage/' . $menu->foto) }}" alt="{{ $menu->nama_menu }}" width="100" height="100" class="img-thumbnail rounded d-block mb-1" style="object-fit: cover;">
+                            <div class="small text-muted mb-1">Utama (Lama)</div>
+                            <button type="button" class="btn btn-sm btn-danger py-0 px-2" onclick="deleteMenuImage('{{ route('menu.photo.destroy', $menu->id) }}')">
+                                Hapus
+                            </button>
+                        </div>
+                    @endif
+
+                    @if(!$menu->foto && $menu->images->isEmpty())
+                        <span class="text-muted small">Belum ada foto menu.</span>
+                    @endif
+                </div>
+
+                <label for="gambar" class="form-label mt-2">Tambah Foto Menu (Bisa pilih lebih dari satu)</label>
+                <input type="file" class="form-control" id="gambar" name="gambar[]" accept=".jpg,.jpeg,.png,.webp" multiple>
+                <small class="text-muted">Biarkan kosong jika tidak ingin menambah foto baru.</small>
             </div>
 
             <button type="submit" class="btn btn-gray-800 mt-2">Update Menu</button>
         </form>
     </div>
+
+    <form id="delete-image-form" method="POST" style="display: none;">
+        @csrf
+        @method('DELETE')
+    </form>
+
+    <script>
+        function deleteMenuImage(url) {
+            if (confirm('Yakin ingin menghapus foto ini?')) {
+                const form = document.getElementById('delete-image-form');
+                form.action = url;
+                form.submit();
+            }
+        }
+    </script>
 @endsection
